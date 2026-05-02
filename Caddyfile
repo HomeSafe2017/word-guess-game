@@ -1,0 +1,4 @@
+wordgaming.260428.shop {
+    # 端口需与 config.json 中的 port 保持一致
+    reverse_proxy localhost:5000
+}

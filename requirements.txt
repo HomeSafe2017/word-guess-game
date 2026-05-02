@@ -1,0 +1,4 @@
+flask>=3.0
+sentence-transformers>=3.0
+torch>=2.0
+modelscope>=1.0

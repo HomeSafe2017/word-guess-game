@@ -1,0 +1,9 @@
+{
+    "_comment": "词语温度计 - 猜词游戏配置文件",
+    "port": 5000,
+    "host": "0.0.0.0",
+    "debug": false,
+    "model_name": "paraphrase-multilingual-MiniLM-L12-v2",
+    "model_cache_dir": "models",
+    "download_source": "modelscope"
+}
